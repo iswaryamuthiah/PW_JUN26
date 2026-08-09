@@ -14,7 +14,7 @@ test("upload single file",async({page})=>{
 
 })
 
-test.only("upload multiplefiles",async({page})=>{
+test("upload multiplefiles",async({page})=>{
 
 await page.goto("https://the-internet.herokuapp.com/upload");
 
